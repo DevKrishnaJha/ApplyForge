@@ -426,12 +426,6 @@ function ResumePage() {
   }
 }
 
-  const entryCount = importedProfile
-    ? importedProfile.education.length +
-      importedProfile.projects.length +
-      importedProfile.experience.length
-    : 0
-
   return (
     <div className="site-shell">
       <Header />
